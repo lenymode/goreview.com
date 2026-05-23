@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1800" viewBox="0 0 1600 1800" fill="none">
+  <title>GoReview.com Editable Illustrator Design Board</title>
+  <desc>Open this SVG in Adobe Illustrator to edit the GoReview brand system and page components.</desc>
+  <defs>
+    <linearGradient id="markGradient" x1="80" y1="80" x2="190" y2="205" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2F80ED"/>
+      <stop offset="1" stop-color="#123C69"/>
+    </linearGradient>
+    <linearGradient id="blueGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2F80ED"/>
+      <stop offset="1" stop-color="#123C69"/>
+    </linearGradient>
+    <linearGradient id="greenGradient" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#22A06B"/>
+      <stop offset="1" stop-color="#15A86F"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: "Source Sans 3", "Inter", Arial, sans-serif; }
+      .serif { font-family: "Libre Baskerville", Georgia, serif; }
+      .label { fill: #6C7A8D; font-size: 22px; font-weight: 700; letter-spacing: 1.2px; }
+      .small { fill: #6C7A8D; font-size: 18px; font-weight: 600; }
+      .body { fill: #253246; font-size: 24px; font-weight: 500; }
+      .section-title { fill: #0B2447; font-size: 34px; font-weight: 700; }
+      .panel-title { fill: #FFFFFF; font-size: 26px; font-weight: 700; }
+      .card-border { stroke: #D4E1E9; stroke-width: 2; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="1800" fill="#FFFFFF"/>
+
+  <text x="80" y="70" class="sans label">GOREVIEW.COM DESIGN BOARD</text>
+  <text x="80" y="125" class="serif section-title">Premium Medical Review Advertorial System</text>
+  <text x="80" y="164" class="sans small">Editable SVG for Adobe Illustrator. Save as .ai after opening in Illustrator.</text>
+
+  <g id="Logo-Lockup" transform="translate(80 230)">
+    <rect x="0" y="0" width="620" height="190" rx="16" fill="#F7FAFC" class="card-border"/>
+    <text x="28" y="44" class="sans label">LOGO LOCKUP</text>
+    <g transform="translate(30 68)">
+      <rect x="0" y="0" width="88" height="98" rx="23" fill="url(#markGradient)"/>
+      <path d="M44 14C55 22 67.2 26.2 80 27.8C79.1 58.1 64.2 78.7 44 90C23.8 78.7 8.9 58.1 8 27.8C20.8 26.2 33 22 44 14Z" fill="#F8FAFC"/>
+      <path d="M26.4 48.2L40.3 61.8L64.9 34.2" stroke="#15A86F" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="83" cy="3" r="5.8" fill="#F6B43B"/>
+    </g>
+    <text x="142" y="137" fill="#0B2447" class="sans" font-size="62" font-weight="800">Go</text>
+    <text x="228" y="137" fill="#2F80ED" class="sans" font-size="62" font-weight="800">Review</text>
+    <text x="442" y="137" fill="#6C7A8D" class="sans" font-size="28" font-weight="750">.com</text>
+  </g>
+
+  <g id="Color-Palette" transform="translate(760 230)">
+    <rect x="0" y="0" width="760" height="190" rx="16" fill="#F7FAFC" class="card-border"/>
+    <text x="28" y="44" class="sans label">COLOR PALETTE</text>
+    <g transform="translate(28 70)">
+      <rect x="0" y="0" width="88" height="88" rx="8" fill="#0B2447"/>
+      <text x="0" y="118" class="sans small">Navy</text>
+      <text x="0" y="142" class="sans small">#0B2447</text>
+      <rect x="122" y="0" width="88" height="88" rx="8" fill="#2F80ED"/>
+      <text x="122" y="118" class="sans small">Medical Blue</text>
+      <text x="122" y="142" class="sans small">#2F80ED</text>
+      <rect x="284" y="0" width="88" height="88" rx="8" fill="#15A86F"/>
+      <text x="284" y="118" class="sans small">Emerald</text>
+      <text x="284" y="142" class="sans small">#15A86F</text>
+      <rect x="424" y="0" width="88" height="88" rx="8" fill="#F6B43B"/>
+      <text x="424" y="118" class="sans small">Amber</text>
+      <text x="424" y="142" class="sans small">#F6B43B</text>
+      <rect x="556" y="0" width="88" height="88" rx="8" fill="#DD5E49"/>
+      <text x="556" y="118" class="sans small">CTA Coral</text>
+      <text x="556" y="142" class="sans small">#DD5E49</text>
+    </g>
+  </g>
+
+  <g id="Typography" transform="translate(80 480)">
+    <rect x="0" y="0" width="1440" height="270" rx="16" fill="#FFFFFF" class="card-border"/>
+    <text x="28" y="48" class="sans label">TYPOGRAPHY</text>
+    <text x="28" y="112" class="serif" fill="#0B2447" font-size="48" font-weight="700">2026's Top 5 Liver Supplements</text>
+    <text x="28" y="154" class="sans small">Heading: Libre Baskerville Bold</text>
+    <text x="28" y="210" class="sans body">Body copy uses Source Sans 3 for a clean medical/editorial reading experience with strong conversion clarity.</text>
+    <text x="28" y="244" class="sans small">Body: Source Sans 3 Regular / Medium / Bold</text>
+  </g>
+
+  <g id="Header-Component" transform="translate(80 810)">
+    <rect x="0" y="0" width="1440" height="110" fill="#FFFFFF" stroke="#D8E2EA" stroke-width="2"/>
+    <g transform="translate(32 18) scale(0.54)">
+      <rect x="0" y="0" width="88" height="98" rx="23" fill="url(#markGradient)"/>
+      <path d="M44 14C55 22 67.2 26.2 80 27.8C79.1 58.1 64.2 78.7 44 90C23.8 78.7 8.9 58.1 8 27.8C20.8 26.2 33 22 44 14Z" fill="#F8FAFC"/>
+      <path d="M26.4 48.2L40.3 61.8L64.9 34.2" stroke="#15A86F" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="83" cy="3" r="5.8" fill="#F6B43B"/>
+    </g>
+    <text x="98" y="68" fill="#0B2447" class="sans" font-size="38" font-weight="800">Go</text>
+    <text x="151" y="68" fill="#2F80ED" class="sans" font-size="38" font-weight="800">Review</text>
+    <text x="282" y="68" fill="#6C7A8D" class="sans" font-size="18" font-weight="750">.com</text>
+    <text x="620" y="67" fill="#0B2447" class="sans" font-size="23" font-weight="900">HEALTH</text>
+    <text x="762" y="67" fill="#0B2447" class="sans" font-size="23" font-weight="900">BEAUTY</text>
+    <text x="900" y="67" fill="#0B2447" class="sans" font-size="23" font-weight="900">FOR KIDS</text>
+    <rect x="1154" y="26" width="250" height="58" rx="29" fill="#FBFDFC" stroke="#C9D7DF" stroke-width="2"/>
+    <text x="1180" y="63" fill="#6C7A8D" class="sans" font-size="22" font-weight="500">Search...</text>
+    <circle cx="1374" cy="55" r="22" fill="url(#blueGradient)"/>
+    <circle cx="1368" cy="49" r="8" stroke="#FFFFFF" stroke-width="3"/>
+    <path d="M1376 58L1384 66" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <g id="Article-And-Sidebar" transform="translate(80 980)">
+    <rect x="0" y="0" width="900" height="520" rx="8" fill="#FFFFFF" stroke="#D4E1E9" stroke-width="2"/>
+    <text x="36" y="56" class="sans label">SPONSORED ADVERTISING CONTENT</text>
+    <text x="36" y="122" class="serif" fill="#0B2447" font-size="44" font-weight="700">2026's Top 5 Liver Supplements</text>
+    <text x="36" y="170" class="sans body">Premium article card treatment with familiar advertorial structure and clearer hierarchy.</text>
+    <rect x="36" y="214" width="828" height="56" rx="7" fill="#FFFFFF" stroke="#BFD0DD" stroke-width="2"/>
+    <rect x="312" y="214" width="276" height="56" fill="url(#blueGradient)"/>
+    <text x="128" y="250" fill="#123C69" class="sans" font-size="22" font-weight="900">Benefits</text>
+    <text x="376" y="250" fill="#FFFFFF" class="sans" font-size="22" font-weight="900">Key Ingredients</text>
+    <text x="682" y="250" fill="#123C69" class="sans" font-size="22" font-weight="900">Top 5</text>
+    <rect x="36" y="310" width="828" height="160" rx="8" fill="#F7FAFC" stroke="#D4E1E9" stroke-width="2"/>
+    <text x="72" y="372" class="serif" fill="#123C69" font-size="30" font-weight="700">What Can a Clinical-Strength Liver Supplement Do?</text>
+    <text x="72" y="420" class="sans body">Reusable section panels, accordion cards, ranking blocks, and clean callouts.</text>
+
+    <rect x="960" y="0" width="360" height="520" rx="8" fill="#FFFFFF" stroke="#D4E1E9" stroke-width="2"/>
+    <rect x="960" y="0" width="360" height="62" rx="8" fill="url(#blueGradient)"/>
+    <text x="1044" y="40" class="serif panel-title">What You Will Learn</text>
+    <rect x="990" y="92" width="300" height="98" rx="7" fill="#F2F7FB" stroke="#D9E6EE" stroke-width="2"/>
+    <circle cx="1038" cy="141" r="33" fill="#FFFFFF" stroke="#E4EBF0" stroke-width="10"/>
+    <path d="M1038 108A33 33 0 0 1 1071 141" stroke="#2F80ED" stroke-width="10"/>
+    <text x="1021" y="148" fill="#0B2447" class="sans" font-size="18" font-weight="900">14%</text>
+    <text x="1094" y="130" fill="#6C7A8D" class="sans" font-size="14" font-weight="900" letter-spacing="1.5">ESTIMATED</text>
+    <text x="1094" y="162" fill="#0B2447" class="sans" font-size="26" font-weight="900">5 Minutes</text>
+    <g transform="translate(990 225)">
+      <rect width="300" height="56" rx="7" fill="#FFFFFF" stroke="#DCE8EE" stroke-width="2"/>
+      <circle cx="28" cy="28" r="13" fill="url(#greenGradient)"/>
+      <path d="M22 28L26 32L34 23" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="58" y="35" fill="#253246" class="sans" font-size="17" font-weight="900">Benefits of Quality Support</text>
+    </g>
+    <g transform="translate(990 296)">
+      <rect width="300" height="56" rx="7" fill="#FFFFFF" stroke="#DCE8EE" stroke-width="2"/>
+      <circle cx="28" cy="28" r="13" fill="url(#greenGradient)"/>
+      <path d="M22 28L26 32L34 23" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="58" y="35" fill="#253246" class="sans" font-size="17" font-weight="900">What To Look For</text>
+    </g>
+    <g transform="translate(990 367)">
+      <rect width="300" height="56" rx="7" fill="#FFFFFF" stroke="#DCE8EE" stroke-width="2"/>
+      <circle cx="28" cy="28" r="13" fill="url(#greenGradient)"/>
+      <path d="M22 28L26 32L34 23" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="58" y="35" fill="#253246" class="sans" font-size="17" font-weight="900">Top 5 Supplements</text>
+    </g>
+  </g>
+
+  <g id="Product-Card" transform="translate(80 1560)">
+    <rect x="0" y="0" width="1440" height="180" rx="10" fill="#FFFFFF" stroke="#D4E1E9" stroke-width="2"/>
+    <rect x="0" y="0" width="1440" height="5" fill="#2F80ED"/>
+    <text x="32" y="62" fill="#0B2447" class="sans" font-size="22" font-weight="900">1.</text>
+    <text x="66" y="62" fill="#2F80ED" class="serif" font-size="32" font-weight="700">LiverMD®</text>
+    <text x="68" y="94" fill="#6C7A8D" class="sans" font-size="18" font-weight="700">by 1MD Nutrition™</text>
+    <rect x="510" y="32" width="160" height="104" rx="8" fill="#F7FAFC" stroke="#D4E1E9" stroke-width="2"/>
+    <text x="548" y="96" fill="#123C69" class="sans" font-size="52" font-weight="300">A+</text>
+    <text x="546" y="122" fill="#6C7A8D" class="sans" font-size="12" font-weight="900" letter-spacing="1.4">OVERALL GRADE</text>
+    <text x="740" y="58" fill="#0B2447" class="sans" font-size="18" font-weight="900" letter-spacing="1.4">PROS</text>
+    <text x="740" y="92" fill="#253246" class="sans" font-size="19" font-weight="600">Clinically studied ingredients, clean label, strong guarantee.</text>
+    <rect x="1190" y="54" width="160" height="52" rx="26" fill="#DD5E49"/>
+    <text x="1225" y="87" fill="#FFFFFF" class="sans" font-size="18" font-weight="900">Learn More</text>
+  </g>
+</svg>
