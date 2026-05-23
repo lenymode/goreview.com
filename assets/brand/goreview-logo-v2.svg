@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="600" viewBox="0 0 1800 600" fill="none">
+  <title>GoReview.com logo v2 refined</title>
+  <defs>
+    <linearGradient id="markGradient" x1="126" y1="102" x2="472" y2="476" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#14B8A6"/>
+      <stop offset="1" stop-color="#075985"/>
+    </linearGradient>
+    <linearGradient id="shieldFill" x1="245" y1="152" x2="362" y2="395" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#E0F2FE"/>
+    </linearGradient>
+    <filter id="markShadow" x="78" y="66" width="450" height="468" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#0F172A" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1800" height="600" fill="transparent"/>
+
+  <g filter="url(#markShadow)">
+    <rect x="116" y="92" width="392" height="392" rx="98" fill="url(#markGradient)"/>
+    <path d="M312 145C345.5 172.6 385.2 186.4 428 190.7C425.5 319.4 373.6 398.8 312 432C250.4 398.8 198.5 319.4 196 190.7C238.8 186.4 278.5 172.6 312 145Z" fill="url(#shieldFill)"/>
+    <path d="M312 180C337.6 199.3 367.3 210.6 399 215.5C394.8 313.9 355.7 374 312 402C268.3 374 229.2 313.9 225 215.5C256.7 210.6 286.4 199.3 312 180Z" fill="#F8FAFC" stroke="#BEE3F8" stroke-width="8"/>
+    <path d="M255 292L294 331L371 246" stroke="#0F766E" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M405.5 143L415.5 163.5L438 166.8L421.8 182.7L425.6 205L405.5 194.4L385.4 205L389.2 182.7L373 166.8L395.5 163.5L405.5 143Z" fill="#FACC15"/>
+  </g>
+
+  <g aria-label="GoReview.com">
+    <text x="584" y="305" fill="#0F172A" font-family="Arial, Helvetica, sans-serif" font-size="158" font-weight="800" letter-spacing="0">Go</text>
+    <text x="812" y="305" fill="#0F766E" font-family="Arial, Helvetica, sans-serif" font-size="158" font-weight="800" letter-spacing="0">Review</text>
+    <text x="1396" y="305" fill="#64748B" font-family="Arial, Helvetica, sans-serif" font-size="74" font-weight="700" letter-spacing="0">.com</text>
+  </g>
+
+  <g transform="translate(594 354)">
+    <rect x="0" y="0" width="286" height="42" rx="21" fill="#ECFEFF"/>
+    <path d="M27 21L36.2 30L54 12" stroke="#0F766E" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="70" y="28" fill="#0F766E" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" letter-spacing="1.6">EXPERT REVIEWS</text>
+  </g>
+
+  <g transform="translate(910 361)">
+    <path d="M14 0L17.3 9.6H27.5L19.2 15.4L22.5 25L14 19.1L5.5 25L8.8 15.4L0.5 9.6H10.7L14 0Z" fill="#FBBF24"/>
+    <path d="M52 0L55.3 9.6H65.5L57.2 15.4L60.5 25L52 19.1L43.5 25L46.8 15.4L38.5 9.6H48.7L52 0Z" fill="#FBBF24"/>
+    <path d="M90 0L93.3 9.6H103.5L95.2 15.4L98.5 25L90 19.1L81.5 25L84.8 15.4L76.5 9.6H86.7L90 0Z" fill="#FBBF24"/>
+    <path d="M128 0L131.3 9.6H141.5L133.2 15.4L136.5 25L128 19.1L119.5 25L122.8 15.4L114.5 9.6H124.7L128 0Z" fill="#FBBF24"/>
+    <path d="M166 0L169.3 9.6H179.5L171.2 15.4L174.5 25L166 19.1L157.5 25L160.8 15.4L152.5 9.6H162.7L166 0Z" fill="#FBBF24"/>
+  </g>
+</svg>
